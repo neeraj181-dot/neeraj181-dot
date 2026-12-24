@@ -1,93 +1,34 @@
-<h1 align="center">Hi 👋, I'm Neeraj</h1>
+# Hi 👋, I'm Neeraj
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=35&pause=1000&color=00F5FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;Cybersecurity+Enthusiast;Python+Developer;React+Developer;Always+Learning+New+Technologies" />
-</p>
+**Full-stack developer | Building real-world projects | Aspiring open-source contributor**
 
-<p align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-</p>
+I enjoy developing web applications, learning new technologies, and solving practical problems through software. I'm currently exploring cloud development, AI and open-source collaboration.
 
----
+## Currently building
 
-## About Me
+[NexCare](https://github.com/neeraj181-dot/NEXCARE) — An inpatient management and patient safety monitoring system, built as a student project using React JS, Firebase and Python.
 
-- 💻 Full Stack Developer
-- 🔐 Cybersecurity Enthusiast
-- 🐍 Python & Django Developer
-- ⚛️ React & TypeScript Developer
-- ☁️ Learning Cloud & DevOps
-- 🚀 Passionate about building scalable web applications
-
----
-
-## Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,django,react,typescript,javascript,fastapi,docker,linux,git,github,mysql,postgres,vscode,figma,aws"/>
-</p>
-
----
-## Profile viewer
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=neeraj181-dot&label=Profile%20Views&color=0e75b6&style=flat"/>
-</p>
-
----
-
-## GitHub Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=neeraj181-dot&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=neeraj181-dot&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
-## Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/neeraj181-dot/neeraj181-dot/output/github-contribution-grid-snake.svg"/>
-</p>
-
----
-
-## Featured Projects
+## Featured projects
 
 | Project | Description |
-|---------|-------------|
-| **DeployHub** | Deploy frontend and backend applications easily. |
-| **Rentify** | Modern rental marketplace built with Django. |
-| **InterviewAI** | AI-powered interview preparation platform. |
-| **NodeBeacon** | Node.js utility project. |
+| --- | --- |
+| [NexCare](https://github.com/neeraj181-dot/NEXCARE) | Inpatient management and patient safety monitoring |
+| [Rentify](https://github.com/neeraj181-dot/rentify-django) | Rental marketplace built with Django |
+| [InterviewAI](https://github.com/neeraj181-dot/interviewai) | AI-powered interview preparation platform |
+| [NodeBeacon](https://github.com/neeraj181-dot/NodeBeacon) | Node.js utility project |
 
----
-
-## Connect With Me
+## Technologies
 
 <p align="center">
-
-<a href="https://www.linkedin.com/in/neeraj-v-v-a0b500355/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:neeraj1812000@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
+  <img src="https://skillicons.dev/icons?i=python,django,javascript,react,nodejs,firebase,html,css,git,github,figma" alt="Technology stack" />
 </p>
+
+## Open-source goals
+
+- Contribute to projects that solve real-world problems.
+- Write clear documentation and maintain reusable code.
+- Learn from other developers through issues, reviews and pull requests.
+
+## Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/neeraj-v-v-a0b500355/) · [Email](mailto:neeraj1812000@gmail.com)
