@@ -71,7 +71,8 @@ NexCare brings patient registration, admission, bed allocation, clinical records
 | 🏥 [NexCare](https://github.com/neeraj181-dot/NEXCARE) | Inpatient management and patient safety monitoring |
 | 🏠 [Rentify](https://github.com/neeraj181-dot/rentify-django) | Rental marketplace built using Django |
 | 🎯 [InterviewAI](https://github.com/neeraj181-dot/interviewai) | AI-powered interview preparation platform |
-| ⚡ [NodeBeacon](https://github.com/neeraj181-dot/NodeBeacon) | Node.js utility project |
+| ⚡ [NodeBeacon](https://github.com/neeraj181-dot/NodeBeacon) | Infrastructure monitoring platform built with React, Django and Python |
+| 📄 [OurPDF](https://github.com/neeraj181-dot/OurPdf) · [Live demo](https://ourpdf-ochre.vercel.app/) | PDF editing and document/image productivity tools |
 
 ---
 
