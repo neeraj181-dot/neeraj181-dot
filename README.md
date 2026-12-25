@@ -51,72 +51,68 @@ I'm Neeraj, an Integrated MCA student building practical web applications, explo
 
 ---
 
-## Featured open-source project
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B1824,100:1F846D&height=112&text=REPOGUIDE%20AI&fontSize=32&fontColor=FFFFFF&animation=fadeIn" alt="RepoGuide AI"/>
-
-**Understand any public repository.**  
-A developer tool for exploring GitHub codebases, setup instructions, file paths, and beginner-friendly open issues.
-
-<img src="https://img.shields.io/badge/Version-0.1-5DF2C2?style=flat-square" alt="Version 0.1"/>
-<img src="https://img.shields.io/badge/Python-141B2D?style=flat-square&logo=python" alt="Python"/>
-<img src="https://img.shields.io/badge/GitHub_REST_API-141B2D?style=flat-square&logo=github" alt="GitHub REST API"/>
-<img src="https://img.shields.io/badge/License-Apache_2.0-5DF2C2?style=flat-square" alt="Apache License 2.0"/>
-
-<a href="https://github.com/neeraj181-dot/Repoguide-AI"><img src="https://img.shields.io/badge/EXPLORE_REPOGUIDE-1F846D?style=for-the-badge&logo=github&logoColor=white" alt="Explore RepoGuide AI"/></a>
-<a href="https://github.com/neeraj181-dot/Repoguide-AI/issues"><img src="https://img.shields.io/badge/REPORT_AN_ISSUE-152544?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Report an issue"/></a>
-
-*Runs locally with Python. No paid AI key required for v0.1. Adapted from the Apache-licensed Chat with GitHub tutorial; upstream credit is retained in the repository.*
-
-</div>
-
----
-
 ## Project collection
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🏥 NexCare</h3>
+<h3>🔎 RepoGuide AI</h3>
 
-<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:101A30,100:005C78&height=95&text=NEXCARE&fontSize=26&fontColor=FFFFFF" alt="NexCare"/></p>
+<strong>OPEN SOURCE · APACHE 2.0</strong>
 
-Inpatient management and patient safety monitoring prototype, developed with fictional test records.
+Explore public GitHub repositories, find files, read documented setup steps and discover beginner-friendly issues. Runs locally without a paid AI key.
 
-<img src="https://img.shields.io/badge/React-141B2D?logo=react" alt="React"/> <img src="https://img.shields.io/badge/Firebase-141B2D?logo=firebase" alt="Firebase"/> <img src="https://img.shields.io/badge/Python-141B2D?logo=python" alt="Python"/>
+<p><img src="https://img.shields.io/badge/Python-141B2D?logo=python" alt="Python"/> <img src="https://img.shields.io/badge/GitHub_API-141B2D?logo=github" alt="GitHub API"/> <img src="https://img.shields.io/badge/v0.1-1F846D" alt="Version 0.1"/></p>
 
-<p align="center"><a href="https://github.com/neeraj181-dot/NEXCARE"><b>View repository →</b></a></p>
+<a href="https://github.com/neeraj181-dot/Repoguide-AI"><b>Explore repository →</b></a> · <a href="https://github.com/neeraj181-dot/Repoguide-AI/issues">Report issue</a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">📄 OurPDF</h3>
+<h3>⚡ NodeBeacon</h3>
 
-<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:221B40,100:7546CE&height=95&text=OURPDF&fontSize=26&fontColor=FFFFFF" alt="OurPDF"/></p>
+<strong>INFRASTRUCTURE MONITORING</strong>
 
-An all-in-one PDF editing, document and image productivity workspace.
+Monitor server metrics and alerts through an interactive infrastructure dashboard.
 
-<img src="https://img.shields.io/badge/React-141B2D?logo=react" alt="React"/> <img src="https://img.shields.io/badge/FastAPI-141B2D?logo=fastapi" alt="FastAPI"/> <img src="https://img.shields.io/badge/PostgreSQL-141B2D?logo=postgresql" alt="PostgreSQL"/>
+<p><img src="https://img.shields.io/badge/Infrastructure-141B2D?logo=linux" alt="Infrastructure"/> <img src="https://img.shields.io/badge/Monitoring-141B2D" alt="Monitoring"/></p>
 
-<p align="center"><a href="https://github.com/neeraj181-dot/OurPdf"><b>Source →</b></a> · <a href="https://ourpdf-ochre.vercel.app/"><b>Live demo →</b></a></p>
+<a href="https://github.com/neeraj181-dot/NodeBeacon"><b>View project →</b></a>
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-<h3>⚡ NodeBeacon</h3>
+<h3>🏥 NexCare</h3>
 
-Infrastructure monitoring with server metrics, alerts and an interactive dashboard.
+<strong>INPATIENT MANAGEMENT</strong>
 
-[View project →](https://github.com/neeraj181-dot/NodeBeacon)
+Inpatient management and patient safety monitoring prototype, developed with fictional test records.
+
+<p><img src="https://img.shields.io/badge/React-141B2D?logo=react" alt="React"/> <img src="https://img.shields.io/badge/Firebase-141B2D?logo=firebase" alt="Firebase"/> <img src="https://img.shields.io/badge/Python-141B2D?logo=python" alt="Python"/></p>
+
+<a href="https://github.com/neeraj181-dot/NEXCARE"><b>View repository →</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📄 OurPDF</h3>
+
+<strong>DOCUMENT PRODUCTIVITY</strong>
+
+An all-in-one PDF editing, document and image productivity workspace.
+
+<p><img src="https://img.shields.io/badge/React-141B2D?logo=react" alt="React"/> <img src="https://img.shields.io/badge/FastAPI-141B2D?logo=fastapi" alt="FastAPI"/> <img src="https://img.shields.io/badge/PostgreSQL-141B2D?logo=postgresql" alt="PostgreSQL"/></p>
+
+<a href="https://github.com/neeraj181-dot/OurPdf"><b>Source →</b></a> · <a href="https://ourpdf-ochre.vercel.app/"><b>Live demo →</b></a>
 
 </td>
 </tr>
 </table>
+
+*RepoGuide AI is adapted from the Apache-licensed Chat with GitHub tutorial. Upstream credit is retained in its repository.*
 
 ---
 
