@@ -14,6 +14,14 @@
 
 ---
 
+## GitHub metrics
+
+<div align="center">
+
+<img width="100%" src="assets/profile-metrics.svg" alt="Snapshot of public GitHub repository, follower, language and recent activity statistics"/>
+
+</div>
+
 ## About me
 
 I'm Neeraj, an Integrated MCA student building practical web applications, exploring AI and cybersecurity, and learning through open-source development.
