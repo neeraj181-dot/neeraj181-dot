@@ -138,7 +138,7 @@ Infrastructure monitoring with server metrics, alerts and an interactive dashboa
 
 <img width="85%" src="https://github-readme-streak-stats-eight.vercel.app?user=neeraj181-dot&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=neeraj181-dot&theme=tokyo-night&hide_border=true&color=00D9FF&line=00D9FF&point=FFFFFF" alt="GitHub activity graph"/>
+<a href="https://github.com/neeraj181-dot#js-contribution-activity-description"><img width="100%" src="assets/contribution-calendar.svg" alt="GitHub contribution calendar; 156 contributions as of 25 Dec 2026"/></a>
 
 <img width="100%" src="https://raw.githubusercontent.com/neeraj181-dot/neeraj181-dot/output/github-contribution-grid-snake.svg" alt="Animated contribution snake"/>
 
