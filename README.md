@@ -52,8 +52,6 @@ I'm Neeraj, an Integrated MCA student building practical web applications, explo
 **Understand any public repository.**  
 A developer tool for exploring GitHub codebases, setup instructions, file paths, and beginner-friendly open issues.
 
-<a href="https://github.com/neeraj181-dot/Repoguide-AI"><img width="85%" src="https://raw.githubusercontent.com/neeraj181-dot/Repoguide-AI/main/docs/repoguide-preview.png" alt="RepoGuide AI homepage screenshot"/></a>
-
 <img src="https://img.shields.io/badge/Version-0.1-5DF2C2?style=flat-square" alt="Version 0.1"/>
 <img src="https://img.shields.io/badge/Python-141B2D?style=flat-square&logo=python" alt="Python"/>
 <img src="https://img.shields.io/badge/GitHub_REST_API-141B2D?style=flat-square&logo=github" alt="GitHub REST API"/>
