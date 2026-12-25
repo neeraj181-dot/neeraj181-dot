@@ -98,33 +98,13 @@ An all-in-one PDF editing, document and image productivity workspace.
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td colspan="2" valign="top">
 
 <h3>⚡ NodeBeacon</h3>
 
 Infrastructure monitoring with server metrics, alerts and an interactive dashboard.
 
 [View project →](https://github.com/neeraj181-dot/NodeBeacon)
-
-</td>
-<td valign="top">
-
-<h3>🏠 Rentify</h3>
-
-A modern rental marketplace built with Django.
-
-[View project →](https://github.com/neeraj181-dot/rentify-django)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-<h3>🎯 InterviewAI</h3>
-
-AI-powered interview preparation platform.
-
-[View project →](https://github.com/neeraj181-dot/interviewai)
 
 </td>
 </tr>
