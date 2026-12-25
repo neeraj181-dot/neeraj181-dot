@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:070B14,45:15254B,100:00D9FF&height=270&section=header&text=NEERAJ&fontSize=76&fontColor=E6F7FF&animation=fadeIn&fontAlignY=43&desc=DEVELOPER%20%2F%20BUILDER%20%2F%20LEARNER&descAlignY=65&descSize=17" alt="Neeraj — Developer, Builder, Learner"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&duration=2600&pause=850&color=00D9FF&center=true&vCenter=true&width=850&lines=Full-Stack+Developer;Building+NexCare+and+OurPDF;Exploring+Cybersecurity+and+AI;Learning+by+building;On+the+road+to+Open+Source" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&duration=2600&pause=850&color=00D9FF&center=true&vCenter=true&width=850&lines=Full-Stack+Developer;Building+NexCare+and+OurPDF;Maintaining+RepoGuide+AI;Exploring+Cybersecurity+and+AI;Learning+by+building;On+the+road+to+Open+Source" alt="Animated introduction"/>
 
 <p>
 <a href="https://www.linkedin.com/in/neeraj-v-v-a0b500355/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -102,13 +102,32 @@ A modern rental marketplace built with Django.
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td valign="top">
 
 <h3 align="center">🎯 InterviewAI</h3>
 
 AI-powered interview preparation platform.
 
 <p align="center"><a href="https://github.com/neeraj181-dot/interviewai"><img src="https://img.shields.io/badge/VIEW_PROJECT-00A8CC?style=for-the-badge&logo=github&logoColor=white" alt="View InterviewAI"/></a></p>
+
+</td>
+<td valign="top">
+
+<h3 align="center">🔎 RepoGuide AI</h3>
+
+<p align="center">
+<a href="https://github.com/neeraj181-dot/Repoguide-AI"><img width="95%" src="https://raw.githubusercontent.com/neeraj181-dot/Repoguide-AI/main/docs/repoguide-preview.png" alt="RepoGuide AI repository explorer"/></a>
+</p>
+
+An Apache 2.0 open-source tool to explore public GitHub repositories, find files, read documented setup steps and discover open issues. Version 0.1 works locally without a paid AI API key.
+
+<p>
+<img src="https://img.shields.io/badge/Python-141B2D?logo=python" alt="Python"/>
+<img src="https://img.shields.io/badge/GitHub_API-141B2D?logo=github" alt="GitHub API"/>
+<img src="https://img.shields.io/badge/Apache_2.0-141B2D?logo=apache" alt="Apache 2.0"/>
+</p>
+
+<p align="center"><a href="https://github.com/neeraj181-dot/Repoguide-AI"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-00A8CC?style=for-the-badge&logo=github&logoColor=white" alt="View RepoGuide AI repository"/></a></p>
 
 </td>
 </tr>
@@ -144,7 +163,7 @@ AI-powered interview preparation platform.
 
 ## 🌐 OPEN-SOURCE JOURNEY
 
-- Build and maintain useful applications.
+- Build and maintain useful applications, including [RepoGuide AI](https://github.com/neeraj181-dot/Repoguide-AI).
 - Improve documentation, fix issues and learn from code reviews.
 - Collaborate with developers and contribute to open-source projects.
 
