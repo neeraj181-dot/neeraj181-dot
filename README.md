@@ -7,13 +7,13 @@
 
 </div>
 
-### 🟥 `about / whoami`
+### <img src="assets/animated-terminal-marker.svg" width="22" height="22" alt=""/> `about / whoami`
 
 Building practical software, local AI developer tools, and exploring full-stack development, Rust and cybersecurity.
 
 <img width="100%" src="assets/red-profile-timeline.svg" alt="Project milestones: FerrumDrive, NexCare, ForgeWeb and RepoGuide AI"/>
 
-### 🟥 `stack / ls ~/stack`
+### <img src="assets/animated-terminal-marker.svg" width="22" height="22" alt=""/> `stack / ls ~/stack`
 
 <div align="center">
 
@@ -35,13 +35,13 @@ Building practical software, local AI developer tools, and exploring full-stack 
 
 </div>
 
-### 🟥 `stats / contributions`
+### <img src="assets/animated-terminal-marker.svg" width="22" height="22" alt=""/> `stats / contributions`
 
 <a href="https://github.com/neeraj181-dot#js-contribution-activity-description"><img width="100%" src="assets/red-profile-activity.svg" alt="Animated red GitHub activity dashboard with contribution and streak snapshots"/></a>
 
 <sub>[Live contribution activity](https://github.com/neeraj181-dot#js-contribution-activity-description) · [Live streak stats](https://github-readme-streak-stats-eight.vercel.app?user=neeraj181-dot&amp;theme=tokyonight)</sub>
 
-### 🟥 `projects / gh repo list --pinned`
+### <img src="assets/animated-terminal-marker.svg" width="22" height="22" alt=""/> `projects / gh repo list --pinned`
 
 <div align="center">
 
@@ -55,7 +55,7 @@ Building practical software, local AI developer tools, and exploring full-stack 
 
 <sub>RepoGuide AI credits the upstream Apache-licensed Chat with GitHub example in its repository.</sub>
 
-### 🟥 `featured / FerrumDrive`
+### <img src="assets/animated-terminal-marker.svg" width="22" height="22" alt=""/> `featured / FerrumDrive`
 
 <a href="https://github.com/neeraj181-dot/FerrumDrive"><img width="100%" src="https://raw.githubusercontent.com/neeraj181-dot/FerrumDrive/main/docs/screenshots/cinema-home.png" alt="FerrumDrive Cinema interface using example media"/></a>
 
@@ -65,7 +65,7 @@ Experimental personal Telegram-backed vault with an encrypted file library, cine
 
 [Explore source →](https://github.com/neeraj181-dot/FerrumDrive) · [Build instructions](https://github.com/neeraj181-dot/FerrumDrive#build-from-source) · [Report an issue](https://github.com/neeraj181-dot/FerrumDrive/issues)
 
-### 🟥 `more / repositories`
+### <img src="assets/animated-terminal-marker.svg" width="22" height="22" alt=""/> `more / repositories`
 
 | Repository | Focus |
 |---|---|
