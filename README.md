@@ -1,11 +1,13 @@
 <div align="center">
 
-<img width="100%" src="assets/cyber-profile.svg" alt="Neeraj V. V. — integrated MCA student, full-stack developer, AI tools and Rust systems"/>
+<img width="100%" src="assets/cyber-profile-motion.svg" alt="Neeraj V. V. — integrated MCA student, full-stack developer, AI tools and Rust systems"/>
 
 <a href="https://www.linkedin.com/in/neeraj-v-v-a0b500355/"><img src="https://img.shields.io/badge/LINKEDIN-102b3e?style=for-the-badge&amp;logo=linkedin&amp;logoColor=55ead6" alt="LinkedIn"/></a>
 <a href="https://github.com/neeraj181-dot?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-102b3e?style=for-the-badge&amp;logo=github&amp;logoColor=55ead6" alt="Repositories"/></a>
 
 [Projects](#02--pinned-projects) · [Tech stack](#03--development-toolkit) · [Activity](#04--github-activity)
+
+<img width="100%" src="assets/cyber-terminal-motion.svg" alt="Animated terminal cycling through Rust, full-stack development and open-source projects"/>
 
 </div>
 
