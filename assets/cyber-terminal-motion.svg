@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="106" viewBox="0 0 1000 106" role="img" aria-labelledby="t d">
+<title id="t">Animated developer terminal</title><desc id="d">A looping sequence of typed project topics: Rust and local AI, full-stack apps, and open-source development.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#08131e"/><stop offset="1" stop-color="#111b32"/></linearGradient><clipPath id="type"><rect x="134" y="47" width="840" height="40"><animate attributeName="width" values="0;840;840;0" keyTimes="0;.28;.89;1" dur="4s" repeatCount="indefinite"/></rect></clipPath></defs>
+<rect x="1" y="1" width="998" height="104" rx="13" fill="url(#bg)" stroke="#31435d" stroke-width="2"/>
+<path d="M1 34H999" stroke="#32465f"/>
+<circle cx="24" cy="18" r="4" fill="#ed7184"/><circle cx="38" cy="18" r="4" fill="#f3c877"/><circle cx="52" cy="18" r="4" fill="#54eacb"/>
+<g font-family="Consolas, Menlo, monospace"><text x="74" y="22" font-size="12" font-weight="700" fill="#98b5cc" letter-spacing="2">FORGE / DEVELOPER TERMINAL</text><text x="976" y="22" text-anchor="end" font-size="12" fill="#60f5d6">BUILD · LEARN · SHARE</text><text x="24" y="73" font-size="22" fill="#53ebd1" font-weight="bold">neeraj@~$</text>
+<g clip-path="url(#type)" font-size="22" font-weight="600" fill="#e1efff">
+<text x="151" y="73">build --rust --local-ai<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.331;.334;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="151" y="73" opacity="0">develop --full-stack<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.332;.334;.665;.667;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="151" y="73" opacity="0">contribute --open-source<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.665;.667;1" dur="12s" repeatCount="indefinite"/></text>
+</g><text x="975" y="73" font-size="24" text-anchor="end" fill="#55efdb">▌<animate attributeName="opacity" values="1;1;.15;.15;1" dur="1.2s" repeatCount="indefinite"/></text></g></svg>
