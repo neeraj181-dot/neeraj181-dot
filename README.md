@@ -188,19 +188,9 @@ A collection of AI development skills and resources.
 
 <div align="center">
 
-<a href="https://github.com/neeraj181-dot?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC_REPOSITORIES-23-20b6a5?style=for-the-badge" alt="23 public repositories"/></a>
-<a href="https://github.com/neeraj181-dot?tab=followers"><img src="https://img.shields.io/badge/FOLLOWERS-52-667bda?style=for-the-badge" alt="52 followers"/></a>
-<img src="https://img.shields.io/badge/PINNED_PROJECTS-6-20b6a5?style=for-the-badge" alt="6 pinned projects"/>
+<a href="https://github.com/neeraj181-dot#js-contribution-activity-description"><img width="100%" src="assets/cyber-activity-dashboard.svg" alt="Animated dashboard: 199 contributions, 5-day current streak, 8-day longest streak, and a contribution calendar. December 2026 snapshots."/></a>
 
-<sub>Public profile snapshot · 28 December 2026</sub>
-
-<br/>
-
-<img width="100%" src="https://github-readme-streak-stats-eight.vercel.app?user=neeraj181-dot&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak"/>
-
-<a href="https://github.com/neeraj181-dot#js-contribution-activity-description"><img width="100%" src="assets/contribution-calendar.svg" alt="Contribution calendar snapshot from 25 December 2026"/></a>
-
-<img width="100%" src="https://raw.githubusercontent.com/neeraj181-dot/neeraj181-dot/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake"/>
+[Live activity](https://github.com/neeraj181-dot#js-contribution-activity-description) · [Live streak stats](https://github-readme-streak-stats-eight.vercel.app?user=neeraj181-dot&amp;theme=tokyonight) · [Repositories](https://github.com/neeraj181-dot?tab=repositories)
 
 </div>
 
@@ -208,9 +198,7 @@ A collection of AI development skills and resources.
 
 <div align="center">
 
-`01 / Build useful software` &nbsp; · &nbsp; `02 / Document the work` &nbsp; · &nbsp; `03 / Improve with feedback`
-
-**Interested in a project?** Explore its source, report an issue, or share ideas for improving it.
+**Build useful software. Share the work. Improve with feedback.**
 
 <a href="https://github.com/neeraj181-dot?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-102b3e?style=for-the-badge&amp;logo=github&amp;logoColor=55ead6" alt="Explore all projects"/></a>
 
