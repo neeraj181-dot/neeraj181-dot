@@ -27,6 +27,8 @@ Building practical software, local AI developer tools, and exploring full-stack 
 
 <a href="https://github.com/neeraj181-dot#js-contribution-activity-description"><img width="100%" src="assets/red-profile-activity.svg" alt="Animated red GitHub activity dashboard with contribution and streak snapshots"/></a>
 
+<img width="100%" src="https://raw.githubusercontent.com/neeraj181-dot/neeraj181-dot/output/github-contribution-grid-snake-red.svg" alt="Animated red GitHub contribution snake"/>
+
 <sub>[Live contribution activity](https://github.com/neeraj181-dot#js-contribution-activity-description) · [Live streak stats](https://github-readme-streak-stats-eight.vercel.app?user=neeraj181-dot&amp;theme=tokyonight)</sub>
 
 ### <img src="assets/animated-terminal-marker.svg" width="22" height="22" alt=""/> `projects / gh repo list --pinned`
