@@ -1,155 +1,215 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:070B14,42:15254B,100:00D9FF&height=260&section=header&text=NEERAJ%20V.%20V.&fontSize=60&fontColor=E6F7FF&animation=fadeIn&fontAlignY=43&desc=DEVELOPER%20%7C%20OPEN-SOURCE%20BUILDER&descAlignY=66&descSize=16" alt="Neeraj V. V. — developer and open-source builder"/>
+<img width="100%" src="assets/cyber-profile.svg" alt="Neeraj V. V. — integrated MCA student, full-stack developer, AI tools and Rust systems"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=Turning+ideas+into+working+software;Building+NexCare+and+OurPDF;Maintaining+RepoGuide+AI;Learning+in+public.+Building+in+public." alt="Turning ideas into working software"/>
+<a href="https://www.linkedin.com/in/neeraj-v-v-a0b500355/"><img src="https://img.shields.io/badge/LINKEDIN-102b3e?style=for-the-badge&amp;logo=linkedin&amp;logoColor=55ead6" alt="LinkedIn"/></a>
+<a href="https://github.com/neeraj181-dot?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-102b3e?style=for-the-badge&amp;logo=github&amp;logoColor=55ead6" alt="Repositories"/></a>
 
-<a href="https://www.linkedin.com/in/neeraj-v-v-a0b500355/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:neeraj1812000@gmail.com"><img src="https://img.shields.io/badge/Contact-152544?style=for-the-badge&logo=gmail&logoColor=00D9FF" alt="Contact"/></a>
-<a href="https://github.com/neeraj181-dot?tab=repositories"><img src="https://img.shields.io/badge/Repositories-152544?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Repositories"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=neeraj181-dot&label=PROFILE+VIEWS&color=00B8D9&style=flat-square" alt="Profile views"/>
+[Projects](#02--pinned-projects) · [Tech stack](#03--development-toolkit) · [Activity](#04--github-activity)
 
 </div>
 
----
+## 01 / Developer profile
 
-## GitHub metrics
-
-<div align="center">
-
-<img width="100%" src="assets/profile-metrics.svg" alt="Snapshot of public GitHub repository, follower, language and recent activity statistics"/>
-
-</div>
-
-## About me
-
-I'm Neeraj, an Integrated MCA student building practical web applications, exploring AI and cybersecurity, and learning through open-source development.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**BUILDING NOW**
-
-- NexCare · inpatient management
-- RepoGuide AI · developer tooling
-- OurPDF · document productivity
-
-</td>
-<td width="50%" valign="top">
-
-**CURRENT FOCUS**
-
-- Full-stack development
-- Python and backend fundamentals
-- Cloud, AI, and open-source collaboration
-
-</td>
-</tr>
-</table>
-
----
-
-## Project collection
+Building practical applications, exploring full-stack development, AI tools, Rust and cybersecurity, and learning through open-source projects.
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-<h3>🔎 RepoGuide AI</h3>
+**CURRENTLY BUILDING**
 
-<strong>OPEN SOURCE · APACHE 2.0</strong>
-
-Explore public GitHub repositories, find files, read documented setup steps and discover beginner-friendly issues. Runs locally without a paid AI key.
-
-<p><img src="https://img.shields.io/badge/Python-141B2D?logo=python" alt="Python"/> <img src="https://img.shields.io/badge/GitHub_API-141B2D?logo=github" alt="GitHub API"/> <img src="https://img.shields.io/badge/v0.1-1F846D" alt="Version 0.1"/></p>
-
-<a href="https://github.com/neeraj181-dot/Repoguide-AI"><b>Explore repository →</b></a> · <a href="https://github.com/neeraj181-dot/Repoguide-AI/issues">Report issue</a>
+- FerrumDrive · personal cloud-drive experiment
+- NexCare · inpatient management and safety monitoring
+- ForgeWeb · local AI development tools
 
 </td>
 <td width="50%" valign="top">
 
-<h3>⚡ NodeBeacon</h3>
+**CURRENTLY LEARNING**
 
-<strong>INFRASTRUCTURE MONITORING</strong>
+- Rust systems and desktop development
+- Python and backend engineering
+- Cloud integration and application security
 
-Monitor server metrics and alerts through an interactive infrastructure dashboard.
+</td>
+</tr>
+</table>
 
-<p><img src="https://img.shields.io/badge/Infrastructure-141B2D?logo=linux" alt="Infrastructure"/> <img src="https://img.shields.io/badge/Monitoring-141B2D" alt="Monitoring"/></p>
+### Project spotlight · FerrumDrive
 
-<a href="https://github.com/neeraj181-dot/NodeBeacon"><b>View project →</b></a>
+<table width="100%">
+<tr>
+<td width="47%" valign="top">
+
+<a href="https://github.com/neeraj181-dot/FerrumDrive"><img width="100%" src="https://raw.githubusercontent.com/neeraj181-dot/FerrumDrive/main/docs/screenshots/cinema-home.png" alt="FerrumDrive Cinema interface using example media"/></a>
+
+</td>
+<td width="53%" valign="top">
+
+<h3>FerrumDrive</h3>
+
+An experimental Windows desktop app built with Rust and Tauri for organizing files in a personal Telegram-backed vault, with a cinematic media library and Explorer integration.
+
+<img src="https://img.shields.io/badge/Rust-844e36?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust"/> <img src="https://img.shields.io/badge/Tauri-2e5863?style=flat-square&amp;logo=tauri&amp;logoColor=white" alt="Tauri"/> <img src="https://img.shields.io/badge/Experimental-4d4087?style=flat-square" alt="Experimental"/>
+
+<a href="https://github.com/neeraj181-dot/FerrumDrive"><b>Explore the project →</b></a><br/>
+<a href="https://github.com/neeraj181-dot/FerrumDrive#build-from-source">Build from source</a> · <a href="https://github.com/neeraj181-dot/FerrumDrive/issues">Feedback</a>
+
+<sub>Unofficial third-party Telegram project. Keep independent backups. See the repository for limitations and upstream notices.</sub>
+
+</td>
+</tr>
+</table>
+
+## 02 / Pinned projects
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/neeraj181-dot/NodeBeacon">NodeBeacon</a></h3>
+
+<sub><b>INFRASTRUCTURE / MONITORING</b></sub>
+
+Dashboard for monitoring server metrics and infrastructure alerts.
+
+<img src="https://img.shields.io/badge/Monitoring-0b5360?style=flat-square" alt="Monitoring"/> <img src="https://img.shields.io/badge/Infrastructure-263449?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Infrastructure"/>
+
+<a href="https://github.com/neeraj181-dot/NodeBeacon"><b>Explore source →</b></a><br/>
+<a href="https://github.com/neeraj181-dot/NodeBeacon/stargazers"><img src="https://img.shields.io/github/stars/neeraj181-dot/NodeBeacon?style=flat-square&amp;color=20b6a5&amp;label=stars" alt="NodeBeacon stars"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/neeraj181-dot/rentify-django">Rentify</a></h3>
+
+<sub><b>WEB APPLICATION</b></sub>
+
+Rental marketplace built with Django.
+
+<img src="https://img.shields.io/badge/Django-154734?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django"/> <img src="https://img.shields.io/badge/Web-263449?style=flat-square" alt="Web"/>
+
+<a href="https://github.com/neeraj181-dot/rentify-django"><b>Explore source →</b></a><br/>
+<a href="https://github.com/neeraj181-dot/rentify-django/stargazers"><img src="https://img.shields.io/github/stars/neeraj181-dot/rentify-django?style=flat-square&amp;color=20b6a5&amp;label=stars" alt="Rentify stars"/></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🏥 NexCare</h3>
+<h3><a href="https://github.com/neeraj181-dot/NEXCARE">NexCare</a></h3>
 
-<strong>INPATIENT MANAGEMENT</strong>
+<sub><b>HEALTHCARE / COMPUTER VISION</b></sub>
 
-Inpatient management and patient safety monitoring prototype, developed with fictional test records.
+Academic inpatient-management prototype with role-based portals, Firebase and AI-assisted possible-fall alerts.
 
-<p><img src="https://img.shields.io/badge/React-141B2D?logo=react" alt="React"/> <img src="https://img.shields.io/badge/Firebase-141B2D?logo=firebase" alt="Firebase"/> <img src="https://img.shields.io/badge/Python-141B2D?logo=python" alt="Python"/></p>
+<img src="https://img.shields.io/badge/React-20596d?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/Firebase-a75717?style=flat-square&amp;logo=firebase&amp;logoColor=white" alt="Firebase"/> <img src="https://img.shields.io/badge/Python-244a75?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
 
-<a href="https://github.com/neeraj181-dot/NEXCARE"><b>View repository →</b></a>
+<a href="https://github.com/neeraj181-dot/NEXCARE"><b>Explore source →</b></a><br/>
+<a href="https://github.com/neeraj181-dot/NEXCARE/stargazers"><img src="https://img.shields.io/github/stars/neeraj181-dot/NEXCARE?style=flat-square&amp;color=20b6a5&amp;label=stars" alt="NexCare stars"/></a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>📄 OurPDF</h3>
+<h3><a href="https://github.com/neeraj181-dot/OurPdf">OurPDF</a></h3>
 
-<strong>DOCUMENT PRODUCTIVITY</strong>
+<sub><b>DOCUMENT PRODUCTIVITY</b></sub>
 
-An all-in-one PDF editing, document and image productivity workspace.
+PDF and document editing workspace.
 
-<p><img src="https://img.shields.io/badge/React-141B2D?logo=react" alt="React"/> <img src="https://img.shields.io/badge/FastAPI-141B2D?logo=fastapi" alt="FastAPI"/> <img src="https://img.shields.io/badge/PostgreSQL-141B2D?logo=postgresql" alt="PostgreSQL"/></p>
+<img src="https://img.shields.io/badge/React-20596d?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/Python-244a75?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
 
-<a href="https://github.com/neeraj181-dot/OurPdf"><b>Source →</b></a> · <a href="https://ourpdf-ochre.vercel.app/"><b>Live demo →</b></a>
+<a href="https://github.com/neeraj181-dot/OurPdf"><b>Explore source →</b></a> · <a href="https://ourpdf-ochre.vercel.app/">Live demo</a><br/>
+<a href="https://github.com/neeraj181-dot/OurPdf/stargazers"><img src="https://img.shields.io/github/stars/neeraj181-dot/OurPdf?style=flat-square&amp;color=20b6a5&amp;label=stars" alt="OurPDF stars"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/neeraj181-dot/Repoguide-AI">RepoGuide AI</a></h3>
+
+<sub><b>DEVELOPER TOOLS</b></sub>
+
+Explore public GitHub repositories, search files and discover setup instructions. Runs locally without a paid AI key.
+
+<img src="https://img.shields.io/badge/Python-244a75?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/GitHub%20API-263449?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub API"/>
+
+<a href="https://github.com/neeraj181-dot/Repoguide-AI"><b>Explore source →</b></a><br/>
+<a href="https://github.com/neeraj181-dot/Repoguide-AI/stargazers"><img src="https://img.shields.io/github/stars/neeraj181-dot/Repoguide-AI?style=flat-square&amp;color=20b6a5&amp;label=stars" alt="RepoGuide AI stars"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/neeraj181-dot/ClaudeSkills">ClaudeSkills</a></h3>
+
+<sub><b>AI DEVELOPMENT RESOURCES</b></sub>
+
+A collection of AI development skills and resources.
+
+<img src="https://img.shields.io/badge/AI%20Tools-434486?style=flat-square" alt="AI Tools"/> <img src="https://img.shields.io/badge/Resources-263449?style=flat-square" alt="Resources"/>
+
+<a href="https://github.com/neeraj181-dot/ClaudeSkills"><b>Explore source →</b></a><br/>
+<a href="https://github.com/neeraj181-dot/ClaudeSkills/stargazers"><img src="https://img.shields.io/github/stars/neeraj181-dot/ClaudeSkills?style=flat-square&amp;color=20b6a5&amp;label=stars" alt="ClaudeSkills stars"/></a>
 
 </td>
 </tr>
 </table>
 
-*RepoGuide AI is adapted from the Apache-licensed Chat with GitHub tutorial. Upstream credit is retained in its repository.*
+<sub>RepoGuide AI is adapted from an Apache-licensed Chat with GitHub example; upstream credit is retained in the repository.</sub>
 
----
+### More builds
 
-## Tech stack
+| Project | Focus |
+| :-- | :-- |
+| [ForgeWeb](https://github.com/neeraj181-dot/ForgeWeb) | Desktop development environment with local AI and project preview |
+| [RustCapture](https://github.com/neeraj181-dot/RustCapture) | Rust screen-capture tooling inspired by ShareX; GPL-licensed |
+| [SKYBREAK CITY](https://github.com/neeraj181-dot/RIFTHAVOC) | Experimental 3D browser game and multiplayer world |
+
+## 03 / Development toolkit
+
+<table width="100%">
+<tr>
+<td width="50%" align="center"><b>Frontend &amp; application development</b><br/><br/><img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tauri&amp;perline=6&amp;theme=dark" alt="HTML, CSS, JavaScript, React, Vite and Tauri"/></td>
+<td width="50%" align="center"><b>Languages &amp; backend</b><br/><br/><img src="https://skillicons.dev/icons?i=python,rust,django,fastapi,nodejs&amp;perline=5&amp;theme=dark" alt="Python, Rust, Django, FastAPI and Node.js"/></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Database &amp; cloud</b><br/><br/><img src="https://skillicons.dev/icons?i=firebase,postgres,mysql,aws&amp;perline=4&amp;theme=dark" alt="Firebase, PostgreSQL, MySQL and AWS"/></td>
+<td width="50%" align="center"><b>Developer tools &amp; design</b><br/><br/><img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux&amp;perline=5&amp;theme=dark" alt="Git, GitHub, VS Code, Figma and Linux"/></td>
+</tr>
+</table>
+
+<sub>Tools used across my projects and technologies I'm learning.</sub>
+
+## 04 / GitHub activity
 
 <div align="center">
 
-| Web & programming | Databases & development tools |
-| :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=python,javascript,html,css,react,django,nodejs&perline=4" alt="Python, JavaScript, HTML, CSS, React, Django, Node.js"/> | <img src="https://skillicons.dev/icons?i=firebase,postgres,mysql,git,github,vscode,figma,linux&perline=4" alt="Firebase, PostgreSQL, MySQL, Git, GitHub, VS Code, Figma, Linux"/> |
+<a href="https://github.com/neeraj181-dot?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC_REPOSITORIES-23-20b6a5?style=for-the-badge" alt="23 public repositories"/></a>
+<a href="https://github.com/neeraj181-dot?tab=followers"><img src="https://img.shields.io/badge/FOLLOWERS-52-667bda?style=for-the-badge" alt="52 followers"/></a>
+<img src="https://img.shields.io/badge/PINNED_PROJECTS-6-20b6a5?style=for-the-badge" alt="6 pinned projects"/>
+
+<sub>Public profile snapshot · 28 December 2026</sub>
+
+<br/>
+
+<img width="100%" src="https://github-readme-streak-stats-eight.vercel.app?user=neeraj181-dot&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak"/>
+
+<a href="https://github.com/neeraj181-dot#js-contribution-activity-description"><img width="100%" src="assets/contribution-calendar.svg" alt="Contribution calendar snapshot from 25 December 2026"/></a>
+
+<img width="100%" src="https://raw.githubusercontent.com/neeraj181-dot/neeraj181-dot/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake"/>
 
 </div>
 
 ---
 
-## Building in public
-
 <div align="center">
 
-<img width="85%" src="https://github-readme-streak-stats-eight.vercel.app?user=neeraj181-dot&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+`01 / Build useful software` &nbsp; · &nbsp; `02 / Document the work` &nbsp; · &nbsp; `03 / Improve with feedback`
 
-<a href="https://github.com/neeraj181-dot#js-contribution-activity-description"><img width="100%" src="assets/contribution-calendar.svg" alt="GitHub contribution calendar; 156 contributions as of 25 Dec 2026"/></a>
+**Interested in a project?** Explore its source, report an issue, or share ideas for improving it.
 
-<img width="100%" src="https://raw.githubusercontent.com/neeraj181-dot/neeraj181-dot/output/github-contribution-grid-snake.svg" alt="Animated contribution snake"/>
-
-</div>
-
-### Open-source goals
-
-- Build tools that people can actually use.
-- Welcome constructive feedback, bug reports and contributions.
-- Keep learning, improve documentation and contribute to other projects.
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&pause=1500&color=00D9FF&center=true&vCenter=true&width=650&lines=Keep+building.;Keep+learning.;One+commit+at+a+time." alt="Keep building and learning"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:15244A,100:070B14&height=110&section=footer" alt="Footer"/>
+<a href="https://github.com/neeraj181-dot?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-102b3e?style=for-the-badge&amp;logo=github&amp;logoColor=55ead6" alt="Explore all projects"/></a>
 
 </div>
