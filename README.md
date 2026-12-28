@@ -4,6 +4,7 @@
 
 <a href="https://www.linkedin.com/in/neeraj-v-v-a0b500355/"><img src="https://img.shields.io/badge/LINKEDIN-150b10?style=flat-square&amp;logo=linkedin&amp;logoColor=ff515e" alt="LinkedIn"/></a>
 <a href="https://github.com/neeraj181-dot?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-150b10?style=flat-square&amp;logo=github&amp;logoColor=ff515e" alt="Repositories"/></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=neeraj1812000%40gmail.com"><img src="https://img.shields.io/badge/GMAIL-150b10?style=flat-square&amp;logo=gmail&amp;logoColor=ff515e" alt="Email Neeraj with Gmail"/></a>
 
 </div>
 
