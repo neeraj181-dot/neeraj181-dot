@@ -17,21 +17,9 @@ Building practical software, local AI developer tools, and exploring full-stack 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,python,rust,html,css,react,vite,tauri&amp;perline=8&amp;theme=dark" alt="JavaScript, Python, Rust, HTML, CSS, React, Vite, Tauri"/>
+<img width="100%" src="assets/animated-technology-stack.svg" alt="Animated technology stack: JavaScript, Python, Rust, HTML, CSS, React, Vite, Tauri, Django, FastAPI, Node.js, Firebase, PostgreSQL, MySQL, Git, GitHub, Linux, VS Code, Figma and AWS"/>
 
-<sub><code>JavaScript · Python · Rust · HTML · CSS · React · Vite · Tauri</code></sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,firebase,postgres,mysql,git,github&amp;perline=8&amp;theme=dark" alt="Django, FastAPI, Node.js, Firebase, PostgreSQL, MySQL, Git, GitHub"/>
-
-<sub><code>Django · FastAPI · Node.js · Firebase · PostgreSQL · MySQL · Git · GitHub</code></sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=linux,vscode,figma,aws&amp;perline=4&amp;theme=dark" alt="Linux, VS Code, Figma and AWS"/>
-
-<sub><code>Linux · VS Code · Figma · AWS</code></sub>
+<sub>Logo artwork from <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a> (MIT), with custom animation.</sub>
 
 </div>
 
