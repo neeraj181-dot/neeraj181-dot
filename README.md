@@ -11,7 +11,7 @@
 
 Building practical software, local AI developer tools, and exploring full-stack development, Rust and cybersecurity.
 
-<img width="100%" src="assets/animated-milestone-timeline.svg" alt="Animated project milestones: FerrumDrive, NexCare, ForgeWeb and RepoGuide AI"/>
+<img width="100%" src="assets/animated-milestone-timeline-v2.svg" alt="Animated project milestones: FerrumDrive, NexCare, ForgeWeb and RepoGuide AI"/>
 
 ### <img src="assets/animated-terminal-marker.svg" width="22" height="22" alt=""/> `stack / ls ~/stack`
 
