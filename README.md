@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="assets/neon-portrait-hero.svg" alt="Neeraj: illustrated portrait, animated neon frame, red dot-matrix name and developer profile"/>
+<img width="100%" src="assets/crimson-pixel-portrait-hero.svg" alt="Neeraj: red pixel-art portrait, animated crimson frame, dot-matrix name and developer profile"/>
 
 <a href="https://www.linkedin.com/in/neeraj-v-v-a0b500355/"><img src="https://img.shields.io/badge/LINKEDIN-150b10?style=flat-square&amp;logo=linkedin&amp;logoColor=ff515e" alt="LinkedIn"/></a>
 <a href="https://github.com/neeraj181-dot?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-150b10?style=flat-square&amp;logo=github&amp;logoColor=ff515e" alt="Repositories"/></a>
