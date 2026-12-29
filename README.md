@@ -60,7 +60,7 @@ Experimental personal Telegram-backed vault with an encrypted file library, cine
 
 | Repository | Focus |
 |---|---|
-| [ForgeWeb](https://github.com/neeraj181-dot/ForgeWeb) | Desktop development environment with local AI and project preview |
+| [Hyuga-IDE](https://github.com/neeraj181-dot/Hyuga-IDE) | Desktop development environment with local AI and project preview |
 | [RustCapture](https://github.com/neeraj181-dot/RustCapture) | Rust screen-capture tooling, GPL-licensed |
 | [SKYBREAK CITY](https://github.com/neeraj181-dot/RIFTHAVOC) | Experimental 3D browser game and multiplayer world |
 
